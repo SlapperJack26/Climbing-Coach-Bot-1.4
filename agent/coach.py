@@ -41,7 +41,7 @@ class ClimbingCoachAgent:
         db: Database,
         proposals: ProposalEngine,
         api_key: str | None = None,
-        model: str = "gemini-2.5-flash",
+        model: str = "gemini-3.5-flash-lite",
     ) -> None:
         self.db = db
         self.proposals = proposals
