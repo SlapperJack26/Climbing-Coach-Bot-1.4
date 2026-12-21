@@ -67,7 +67,7 @@ class ClimbingVideoAnalyzer:
         self,
         db: Database,
         api_key: str | None = None,
-        model: str = "gemini-2.5-flash",
+        model: str = "gemini-3.5-flash-lite",
     ) -> None:
         self.db = db
         self.client = genai.Client(api_key=api_key or os.environ["GEMINI_API_KEY"])
